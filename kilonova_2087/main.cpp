@@ -1,7 +1,7 @@
 #include <iostream>
 using namespace std;
 int t, n, q, x, y;
-long long v[100004];
+unsigned long long v[100004];
 bool verif[2004][2004];
 //int verif(int x, int y){
 //    for(int i = x; i <= y; i++){
