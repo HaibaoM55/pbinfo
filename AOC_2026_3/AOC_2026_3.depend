@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1796302465 source:/home/raul/cod/pbinfo/AOC_2026_3/main.cpp
+	<fstream>
+	<iostream>
+
