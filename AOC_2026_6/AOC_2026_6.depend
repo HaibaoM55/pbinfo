@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1796550848 source:/home/raul/cod/pbinfo/AOC_2026_6/main.cpp
+	<fstream>
+	<string.h>
+	<vector>
+
