@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1797151260 source:/home/raul/cod/pbinfo/kilonova_4337/main.cpp
+	<iostream>
+	<vector>
+	<algorithm>
+
