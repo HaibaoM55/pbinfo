@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1798359040 source:/home/raul/cod/pbinfo/waterreserve/main.cpp
+	<iostream>
+	<algorithm>
+
